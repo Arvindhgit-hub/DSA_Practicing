@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0890-find-and-replace-pattern) |
 | [1002-find-common-characters](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1002-find-common-characters) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2062-count-vowel-substrings-of-a-string) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2287-rearrange-characters-to-make-target-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0451-sort-characters-by-frequency) |
 | [0767-reorganize-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0767-reorganize-string) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2416-sum-of-prefix-scores-of-strings) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1678-goal-parser-interpretation) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2129-capitalize-the-title](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2129-capitalize-the-title) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2416-sum-of-prefix-scores-of-strings) |
 ## Prefix Sum
 |  |
