@@ -1,12 +1,12 @@
 class Solution(object):
     def frequencySort(self, s):
-        count = Counter(s)
-        buckets = [[] for  _ in range(len(s)+1)]
-        for char, freq in count.items():
+        counts = Counter(s)
+        max_freq = max(counts.values())
+        buckets = [[] for _ in range(max_freq + 1)]
+        for char , freq in counts.items():
             buckets[freq].append(char)
-        res = []
-        for freq in range(len(s),0,-1):
+        result = []
+        for freq in range(max_freq,0,-1):
             for char in buckets[freq]:
-                res.append(char * freq)    
-        return "".join(res)
-                
+                result.append(char * freq)
+        return "".join(result)            
