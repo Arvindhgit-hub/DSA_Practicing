@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1544-make-the-string-great) |
 | [1678-goal-parser-interpretation](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1678-goal-parser-interpretation) |
+| [2030-smallest-k-length-subsequence-with-occurrences-of-a-letter](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2129-capitalize-the-title](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2129-capitalize-the-title) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2287-rearrange-characters-to-make-target-string) |
@@ -189,12 +190,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1441-build-an-array-with-stack-operations) |
 | [1544-make-the-string-great](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1544-make-the-string-great) |
+| [2030-smallest-k-length-subsequence-with-occurrences-of-a-letter](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0767-reorganize-string) |
+| [2030-smallest-k-length-subsequence-with-occurrences-of-a-letter](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter) |
 ## String Matching
 |  |
 | ------- |
@@ -233,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1061-lexicographically-smallest-equivalent-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2030-smallest-k-length-subsequence-with-occurrences-of-a-letter](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter) |
 <!---LeetCode Topics End-->
