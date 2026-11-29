@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0389-find-the-difference) |
+| [0394-decode-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0394-decode-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1441-build-an-array-with-stack-operations) |
 | [1544-make-the-string-great](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1544-make-the-string-great) |
 | [2030-smallest-k-length-subsequence-with-occurrences-of-a-letter](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter) |
@@ -241,4 +243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2030-smallest-k-length-subsequence-with-occurrences-of-a-letter](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/2030-smallest-k-length-subsequence-with-occurrences-of-a-letter) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
