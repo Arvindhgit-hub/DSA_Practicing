@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0234-palindrome-linked-list](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0234-palindrome-linked-list) |
 | [0443-string-compression](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0443-string-compression) |
 | [0647-palindromic-substrings](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0680-valid-palindrome-ii) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0394-decode-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1441-build-an-array-with-stack-operations) |
 | [1544-make-the-string-great](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/1544-make-the-string-great) |
@@ -247,5 +249,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0394-decode-string) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
