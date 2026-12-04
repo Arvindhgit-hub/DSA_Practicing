@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0142-linked-list-cycle-ii) |
 | [0165-compare-version-numbers](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0443-string-compression) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0219-contains-duplicate-ii) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0048-rotate-image) |
+| [0202-happy-number](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0202-happy-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -277,4 +280,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
