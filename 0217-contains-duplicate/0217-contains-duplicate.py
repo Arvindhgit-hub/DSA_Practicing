@@ -1,9 +1,9 @@
-class Solution(object):
-    def containsDuplicate(self, nums):
+class Solution:
+    def containsDuplicate(self, nums: list[int]) -> bool:
         n = len(nums)
-        nums.sort()
-        for i in range(n-1):
-            if nums[i] == nums[i+1]:
+        seen = set()
+        for num in nums:
+            if num in seen:
                 return True
-        return False        
-        
+            seen.add(num)    
+        return False    
