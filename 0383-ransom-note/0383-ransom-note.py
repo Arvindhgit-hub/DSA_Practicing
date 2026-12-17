@@ -1,11 +1,8 @@
-class Solution(object):
-    def canConstruct(self, ransomNote, magazine):
-        counts = [0] * 26
-        for char in magazine:
-            counts[ord(char)-ord('a')] +=1
-        for char in ransomNote:
-            index = ord(char)-ord('a')
-            counts[index] -= 1 
-            if counts[index] <0:
-                return False  
+class Solution:
+    def canConstruct(self, ransomNote: str, magazine: str) -> bool:
+        count_r = Counter(ransomNote)
+        count_m = Counter(magazine)
+        for i in count_r:
+            if count_r[i] > count_m[i]:
+                return False
         return True        
