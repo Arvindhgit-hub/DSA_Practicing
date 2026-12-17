@@ -1,6 +1,8 @@
-class Solution(object):
-    def majorityElement(self, nums):
-        nums.sort()
-        n = len(nums)
-        o = n//2
-        return nums[o]
+from collections import Counter
+class Solution:
+    def majorityElement(self, nums: list[int]) -> int:
+        s = Counter(nums)
+        for num in nums:
+            if s[num] > len(nums) // 2:
+                return num 
+        
