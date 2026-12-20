@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0647-palindromic-substrings](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0647-palindromic-substrings) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0008-string-to-integer-atoi) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -300,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0202-happy-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Arvindhgit-hub/DSA_Practicing/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
